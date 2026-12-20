@@ -11,7 +11,7 @@ _Turning ideas into exceptional web experiences._
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-730606?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pegahashrafi.ir)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PegahAshrafi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/pegah-ashrafi-565048456)
 
 </div>
 
@@ -73,11 +73,11 @@ I enjoy turning ideas into practical digital experiences and continuously improv
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Website-maryammiraei.ir-730606?style=flat-square&logo=googlechrome&logoColor=white)](https://pegahashrafi.ir)
+[![Portfolio](https://img.shields.io/badge/Website-pegahashrafi.ir-730606?style=flat-square&logo=googlechrome&logoColor=white)](https://pegahashrafi.ir)
 
-[![GitHub](https://img.shields.io/badge/GitHub-MaryamMiraei-181717?style=flat-square&logo=github)](https://github.com/PegahAshrafi)
+[![GitHub](https://img.shields.io/badge/GitHub-PegahAshrafi-181717?style=flat-square&logo=github)](https://github.com/PegahAshrafi)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](www.linkedin.com/in/pegah-ashrafi-565048456)
 
 </div>
 
