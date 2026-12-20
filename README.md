@@ -3,7 +3,7 @@
 
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:730606,100:210303&height=220&section=header&text=Maryam%20Miraei&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React%20%26%20Next.js&descAlignY=58&descSize=18" width="100%" /> -->
 
-# Hi, I'm Maryam Miraei 👋
+# Hi, I'm Pegah Ashrafi 👋
 
 ### Frontend Developer | React & Next.js
 
